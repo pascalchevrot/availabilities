@@ -79,8 +79,8 @@ footer{font-size:13px;color:var(--muted)}
 <script>
 // Données : créneaux libres (heure de Paris), jours ouvrés avec disponibilités uniquement.
 // La tâche quotidienne ne modifie que UPDATED et FREE.
-const UPDATED = "2026-12-24T02:03:07+01:00";
-const FREE = {"2026-12-25":[["16:00","18:00"]],"2027-01-01":[["16:00","18:00"]],"2027-01-04":[["16:00","18:00"]],"2027-01-05":[["11:30","12:30"],["16:00","18:00"]],"2027-01-08":[["11:00","12:30"],["16:00","18:00"]],"2027-01-11":[["17:00","18:00"]],"2027-01-12":[["14:30","18:00"]]};
+const UPDATED = "2026-12-25T04:19:40+01:00";
+const FREE = {"2027-01-01":[["16:00","18:00"]],"2027-01-04":[["16:00","18:00"]],"2027-01-05":[["11:30","12:30"],["16:00","18:00"]],"2027-01-08":[["11:00","12:30"],["16:00","18:00"]],"2027-01-11":[["17:00","18:00"]],"2027-01-12":[["14:30","18:00"]]};
 const fmtH = s => { const [h,m]=s.split(":"); return (+h)+"h"+(m==="00"?"":m); };
 // Dates construites à midi UTC : le jour affiché ne dépend ni du fuseau ni de l'heure d'été.
 const noon = d => new Date(d+"T12:00:00Z");
